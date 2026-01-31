@@ -12,4 +12,7 @@ It is particularly designed to quickly transform game developer devlogs, educati
 * **⚡ Batch Processing:** Drop 50 videos in the `input` folder and it processes them all sequentially.
 * **🏷️ Automatic Naming:** Adds `_AutoJumped` to the end of output files, so they don't mix with originals.
 * **🎛️ Customizable:** Manage silence sensitivity and margin (gap) with the `settings.json` file.
+
 * **🎞️ Wide Format Support:** Supports `.mp4`, `.mov`, `.mkv`, `.avi`, `.mp3`, `.wav` files.
+
+*dep* https://github.com/WyattBlue/auto-editor/releases/download/29.3.1/auto-editor-windows-amd64.exe
