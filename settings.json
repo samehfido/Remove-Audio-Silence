@@ -1,0 +1,7 @@
+{
+    "margin": "0.2s",
+    "threshold": "4%",
+    "video_codec": "h264",
+    "silent_speed": 99999,
+    "video_speed": 1
+}
